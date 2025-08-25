@@ -1,0 +1,77 @@
+/* ✅ Root container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* ✅ Logo styling */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter, transform;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+}
+
+/* Hover glow + scale + tilt */
+.logo:hover {
+  transform: scale(1.1) rotate(8deg);
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+/* React logo special hover */
+.logo.react:hover {
+  transform: scale(1.15) rotate(-8deg);
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* ✅ Continuous spin if user allows animations */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ✅ Card styling */
+.card {
+  padding: 2em;
+  border-radius: 14px;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+/* Card hover = lift up + shadow */
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* ✅ Floating animation (optional if you want hover bounce) */
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+.card:hover {
+  animation: float 1s ease-in-out infinite;
+}
+
+/* ✅ Link styling */
+.read-the-docs {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.read-the-docs:hover {
+  color: #646cff;
+}
