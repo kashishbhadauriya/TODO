@@ -1,12 +1,26 @@
-# React + Vite
+# To-Do App (Vite + React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and sleek To-Do application built with **Vite** and **React**, designed for quick task tracking and easy deployment on **Render**.
 
-Currently, two official plugins are available:
+##  Live Demo
+Check out the live version here:  
+[https://todo-2-741i.onrender.com/](https://todo-2-741i.onrender.com/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Tech Stack
+- **Vite** — lightning-fast build tool and dev server
+- **React** — component-based UI library
+- (Optional: any UI library or state management you used, e.g., Tailwind CSS, Redux, etc.)
 
-## Expanding the ESLint configuration
+##  Features
+- Add and remove tasks
+- Mark tasks as completed
+- Responsive design—works great on both desktop and mobile
+- Fast & lightweight thanks to Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  Installation (Run Locally)
+```bash
+git clone https://github.com/kashishbhadauriya/TODO.git
+cd TODO
+npm install
+npm run dev
+
